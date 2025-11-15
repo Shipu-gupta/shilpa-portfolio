@@ -1,0 +1,371 @@
+html {
+  scroll-behavior: smooth;
+}
+/* Basic styling */
+:root {
+  --primary: #ff4d6d;      /* Pink-red */
+  --secondary: #4cc9f0;    /* Sky blue */
+  --accent: #7209b7;       /* Purple */
+  --dark: #1a1a1a;
+  --light: #ffffff;
+}
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: white;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 20px;
+  }
+  
+  h1, h2, h3 {
+    color: #007bff;
+  }
+  
+  nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  nav a {
+    padding: 10px 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background: var(--secondary);
+    color: var(--dark);
+}
+  
+  table {
+    border-collapse: collapse;
+    width: 60%;
+  }
+  
+  th {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  td, th {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+  }
+  
+  footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: gray;
+    
+  }
+  /* Section Styling */
+section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Header Styling */
+  header {
+    background-color: #e6f2ff;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  /* Footer Styling */
+  footer {
+    background-color: #f1f1f1;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+  /* Headings & Text */
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  
+  p {
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  
+  /* Buttons (we’ll style the nav links as buttons) */
+  nav a {
+    padding: 10px 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background: var(--secondary);
+    color: var(--dark);
+}
+  
+  /* Table Hover Effect */
+  table tr:hover {
+    background-color: #f2f2f2;
+  }
+
+  /* Layout section using Flexbox */
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .left, .right {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Optional: make headings look distinct */
+  .left h3, .right h3 {
+    color: #007bff;
+  }
+  
+  /* 📱 Responsive Design */
+@media (max-width: 768px) {
+    body {
+      margin: 10px;
+    }
+  
+    nav a {
+      display: block;
+      margin: 5px 0;
+    }
+  
+    .container {
+      flex-direction: column;
+    }
+  
+    table {
+      width: 100%;
+    }
+  
+    section {
+      padding: 15px;
+    }
+  }
+  .profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 20px auto;
+    border: 4px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+/* Contact Section Styling */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  max-width: 500px;
+  margin: 20px auto;
+  gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.send-btn {
+  background: var(--primary);
+  color: white;
+  border-radius: 8px;
+  padding: 12px;
+  transition: 0.3s;
+}
+
+.send-btn:hover {
+  background: var(--accent);
+}
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  background: var(--secondary);
+  color: var(--dark);
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+}
+
+/* Section Styling */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  color: var(--accent);
+  margin-bottom: 20px;
+  font-size: 28px;
+  text-align: center;
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+.skills-list {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.skill {
+  background: var(--secondary);
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  color: var(--dark);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+#topBtn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  display: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+#topBtn:hover {
+  background: var(--accent);
+}
+
+/* -------------------------
+   Mobile Responsive Design
+-------------------------- */
+@media (max-width: 768px) {
+
+  header {
+      padding: 30px 15px;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+  }
+
+  .profile-img {
+      width: 110px;
+      height: 110px;
+  }
+
+  nav a {
+      display: inline-block;
+      margin: 4px;
+      padding: 8px 12px;
+      font-size: 14px;
+  }
+
+  h1 {
+      font-size: 26px;
+  }
+  h2 {
+      font-size: 24px;
+  }
+
+  section {
+      padding: 40px 15px;
+  }
+
+  .projects-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+  }
+
+  .project-card {
+      margin: 0 auto;
+      width: 90%;
+  }
+
+  .contact-form {
+      width: 90%;
+      margin: auto;
+  }
+
+  #topBtn {
+      bottom: 15px;
+      right: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  h1 {
+      font-size: 22px;
+  }
+
+  nav a {
+      font-size: 12px;
+      padding: 6px 10px;
+  }
+
+  .profile-img {
+      width: 90px;
+      height: 90px;
+  }
+
+  .skill {
+      font-size: 14px;
+      padding: 8px 14px;
+  }
+}
+
+
+  
